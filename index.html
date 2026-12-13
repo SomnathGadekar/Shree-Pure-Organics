@@ -4,7 +4,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Shree Pure Organics | शुद्ध गावरान अंडी आणि मोरिंगा</title>
-        <title>Shree Pure Organics | शुद्ध गावरान अंडी आणि मोरिंगा</title>
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body { font-family: system-ui, -apple-system, sans-serif; background-color: #f1f5f9; color: #1e293b; line-height: 1.5; }
@@ -29,107 +28,97 @@
         select, input { width: 100%; padding: 10px; margin-top: 8px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 14px; }
         button { width: 100%; padding: 12px; margin-top: 12px; background-color: #16a34a; color: white; border: none; border-radius: 8px; font-size: 15px; font-weight: bold; cursor: pointer; }
         button:hover { background-color: #15803d; }
+        button:disabled { background-color: #94a3b8; cursor: not-allowed; }
         .grid > div:last-child button { background-color: #1e293b; }
         ul { list-style: none; margin-top: 10px; font-size: 13px; color: #475569; }
         li { margin-bottom: 4px; }
+        .badge { display: inline-block; padding: 3px 8px; border-radius: 6px; font-size: 12px; font-weight: bold; }
+        .badge-orange { background: #ffedd5; color: #9a3412; }
+        .badge-red { background: #fee2e2; color: #991b1b; }
+        .badge-green { background: #dcfce7; color: #166534; }
     </style>
 </head>
-<body class="text-gray-800">
+<body>
 
-    <!-- Header -->
-    <header class="bg-green-700 text-white p-4 shadow-md sticky top-0 z-50">
-        <div class="max-w-4xl mx-auto flex justify-between items-center">
+    <header>
+        <div>
             <div>
-                <h1 class="text-xl font-bold">🌿 Shree Pure Organics</h1>
-                <p class="text-xs text-green-100">अंजनगाव, ता. बारामती | १००% मुक्त संचार गावरान</p>
+                <h1>🌿 Shree Pure Organics</h1>
+                <p>अंजनगाव, ता. बारामती | १००% मुक्त संचार गावरान</p>
             </div>
-            <span class="bg-red-500 text-white text-xs px-2 py-1 rounded-full animate-pulse font-semibold">● LIVE FARM</span>
+            <span>● LIVE FARM</span>
         </div>
     </header>
 
-    <main class="max-w-4xl mx-auto p-4 space-y-6">
-
+    <main>
         <!-- 1. Live Camera & AI Vision Section -->
-        <section class="bg-white rounded-xl shadow p-4">
-            <div class="flex justify-between items-center mb-2">
-                <h2 class="text-lg font-bold text-green-800">📹 लाईव्ह फार्म कॅमेरा (AI मॉनिटरिंग)</h2>
-                <span class="text-xs bg-green-100 text-green-800 px-2 py-1 rounded font-semibold">AI Vision Active</span>
-            </div>
-            
-            <!-- YouTube Live Embed -->
-            <div class="bg-black rounded-lg overflow-hidden mb-3">
-                <iframe class="w-full h-56 sm:h-80" src="https://www.youtube.com/embed/Jo9-haM49lY" title="Live Farm Cam" frameborder="0" allowfullscreen></iframe>
-            </div>
+        <section>
+            <h2>📹 अंजनगाव फार्मची झलक (AI मॉनिटरिंग)</h2>
+            <iframe src="https://www.youtube.com" title="Shree Pure Organics Farm" allowfullscreen></iframe>
 
-            <!-- AI Stats Bar (Google Sheet मधून आपोआप अपडेट होईल) -->
-            <div class="grid grid-cols-3 gap-2 text-center bg-green-50 p-3 rounded-lg border border-green-200">
+            <div class="grid-cols-3">
                 <div>
-                    <p class="text-xs text-gray-500">मोकळ्या जागेतील पक्षी</p>
-                    <p id="bird-count" class="text-lg font-bold text-green-700">185 / 200</p>
+                    <p>मोकळ्या जागेतील पक्षी</p>
+                    <p id="bird-count">185 / 200</p>
                 </div>
                 <div>
-                    <p class="text-xs text-gray-500">आजचा शुद्ध आहार</p>
-                    <p id="daily-feed" class="text-xs sm:text-sm font-bold text-gray-800">मका + बाजरी + शेवग्याचा पाला + bhusa</p>
+                    <p>आजचा शुद्ध आहार</p>
+                    <p id="daily-feed">मका + बाजरी + शेवग्याचा पाला</p>
                 </div>
                 <div>
-                    <p class="text-xs text-gray-500">आजची ताजी अंडी</p>
-                    <p id="egg-stock" class="text-lg font-bold text-orange-600">8 शिल्लक</p>
+                    <p>आजची ताजी अंडी</p>
+                    <p id="egg-stock">8 शिल्लक</p>
                 </div>
             </div>
         </section>
 
-        <!-- 2. Products Section (Eggs + Future Moringa) -->
-        <section class="grid sm:grid-cols-2 gap-4">
-            
+        <!-- 2. Products Section -->
+        <section class="grid">
             <!-- Product 1: Gavran Eggs -->
-            <div class="bg-white rounded-xl shadow p-4 border-t-4 border-orange-500">
-                <span class="bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded font-bold">आज उपलब्ध</span>
-                <h3 class="text-lg font-bold mt-2">🥚 शुद्ध गावरान अंडी (Free-Range)</h3>
-                <p class="text-sm text-gray-600 mt-1">शेवग्याचा पाला आणि नैसर्गिक धान्यावर वाढलेल्या कोंबड्यांची अंडी. कोणतेही केमिकल किंवा अँटिबायोटिक्स नाहीत.</p>
-                <div class="mt-3 text-lg font-bold text-gray-900">₹१८ / अंडे <span class="text-xs font-normal text-gray-500">(किमान ६ अंडी)</span></div>
+            <div>
+                <div>
+                    <span id="stock-badge" class="badge badge-orange">आज उपलब्ध</span>
+                    <h3>🥚 शुद्ध गावरान अंडी (Free-Range)</h3>
+                    <p style="font-size: 14px; color: #475569;">शेवग्याचा पाला आणि नैसर्गिक धान्यावर वाढलेल्या कोंबड्यांची अंडी. कोणतेही केमिकल किंवा अँटिबायोटिक्स नाहीत.</p>
+                    <div id="rate-display" style="margin-top: 10px; font-size: 18px; font-weight: bold;">₹18 / अंडे <span style="font-size: 12px; font-weight: normal; color: #64748b;">(किमान ६ अंडी)</span></div>
+                </div>
                 
-                <div class="mt-4 space-y-2">
-                    <select id="egg-qty" class="w-full border rounded p-2 text-sm">
-                        <option value="6 अंडी (₹108)">६ अंडी पॅक - ₹१०८</option>
-                        <option value="12 अंडी (₹210)">१२ अंडी पॅक - ₹२१०</option>
-                        <option value="30 अंडी ट्रे (₹500)">३० अंडी ट्रे - ₹५००</option>
+                <div>
+                    <select id="egg-qty">
+                        <option value="6 अंडी">६ अंडी पॅक - ₹108</option>
+                        <option value="12 अंडी">१२ अंडी पॅक - ₹216</option>
+                        <option value="30 अंडी ट्रे">३० अंडी ट्रे - ₹540</option>
                     </select>
-                    <select id="delivery-city" class="w-full border rounded p-2 text-sm">
-                        <option value="बारामती शहर">डिलिव्हरी: बारामती शहर</option>
-                        <option value="पुणे (रविवार डिलिव्हरी)">डिलिव्हरी: पुणे (रविवार विशेष)</option>
-                        <option value="फार्म पिकअप (अंजनगाव)">फार्म पिकअप (अंजनगाव)</option>
+                    <select id="delivery-city">
+                        <option value="बारामती शहर">डिलिव्हरी: फक्त बारामती शहर</option>
+                        <option value="अंजनगाव (फार्म पिकअप / लोकल)">डिलिव्हरी: अंजनगाव (फार्म पिकअप / लोकल)</option>
                     </select>
-                    <input type="text" id="cust-name" placeholder="तुमचे नाव आणि पत्ता" class="w-full border rounded p-2 text-sm">
-                    <button onclick="orderWhatsApp('गावरान अंडी')" class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-2 rounded-lg transition">
-                        📲 WhatsApp वर ऑर्डर करा
-                    </button>
+                    <input type="text" id="cust-name" placeholder="तुमचे नाव आणि पूर्ण पत्ता">
+                    <button id="order-btn" onclick="orderWhatsApp('गावरान अंडी')">📲 WhatsApp वर ऑर्डर करा</button>
                 </div>
             </div>
 
             <!-- Product 2: Future Moringa Powder -->
-            <div class="bg-white rounded-xl shadow p-4 border-t-4 border-green-600 flex flex-col justify-between">
+            <div>
                 <div>
-                    <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded font-bold">लवकरच येत आहे (Pre-Booking)</span>
-                    <h3 class="text-lg font-bold mt-2">🌿 ऑरगॅनिक मोरिंगा पावडर (शेवगा)</h3>
-                    <p class="text-sm text-gray-600 mt-1">आमच्या अंजनगावच्या शेतातील शुद्ध शेवग्याच्या पानांपासून सावलीत सुकवून बनवलेली नैसर्गिक पावडर.</p>
-                    <ul class="text-xs text-gray-600 mt-2 space-y-1">
+                    <span class="badge badge-green">लवकरच येत आहे (Pre-Booking)</span>
+                    <h3>🌿 ऑरगॅनिक मोरिंगा पावडर (शेवगा)</h3>
+                    <p style="font-size: 14px; color: #475569;">आमच्या अंजनगावच्या शेतातील शुद्ध शेवग्याच्या पानांपासून सावलीत सुकवून बनवलेली नैसर्गिक पावडर.</p>
+                    <ul>
                         <li>✅ १००% केमिकल-मुक्त आणि ताजी</li>
                         <li>✅ रोगप्रतिकारक शक्ती आणि उर्जेसाठी उत्तम</li>
                     </ul>
                 </div>
-                <div class="mt-4">
-                    <button onclick="orderWhatsApp('मोरिंगा पावडर (Pre-Booking)')" class="w-full bg-gray-800 hover:bg-gray-900 text-white font-bold py-2 rounded-lg transition">
-                        🔔 स्टॉक आल्यावर मला कळवा (Pre-Book)
-                    </button>
+                <div>
+                    <button onclick="orderWhatsApp('मोरिंगा पावडर (Pre-Booking)')">🔔 स्टॉक आल्यावर मला कळवा (Pre-Book)</button>
                 </div>
             </div>
-
         </section>
-
     </main>
 
     <script>
-        const sheetTSVUrl = "https://docs.google.com/spreadsheets/d/e/2PACX-1vQeE0mVFXljHJ5EkhGdZKA4BlVXGXjEkVl1q6D9uRFXhX8jBr3B2JW3KV3rVc4QCoslpKt-iCAFbk1Y/pub?gid=0&single=true&output=tsv";
+        const sheetTSVUrl = "https://docs.google.com/spreadsheets/d/e/2PACX-1vQeE0mVFXljHJ5EkhGdZKA4BlVXGXjEkVl1q6D9uRFXhX8jBr3B2JW3KV3rVc4QCoslpKt-iCAFbk1Y/pub?gid=0&single=true&output=csv";
+        let currentRate = 18;
 
         async function fetchFarmData() {
             try {
@@ -138,30 +127,70 @@
                 const rows = data.split("\n");
                 if (rows.length > 1) {
                     const cols = rows[1].split("\t");
+                    
+                    // 1. पक्षी संख्या
                     if(cols[0]) document.getElementById("bird-count").innerText = cols[0].trim() + " / 200";
-                    if(cols[1]) document.getElementById("egg-stock").innerText = cols[1].trim() + " शिल्लक";
+                    
+                    // 2. अंडी स्टॉक आणि Out of Stock लॉजिक
+                    let stock = parseInt(cols[1]) || 0;
+                    const stockEl = document.getElementById("egg-stock");
+                    const badgeEl = document.getElementById("stock-badge");
+                    const orderBtn = document.getElementById("order-btn");
+
+                    if (stock <= 0) {
+                        stockEl.innerText = "0 (स्टॉक संपला)";
+                        stockEl.style.color = "#dc2626";
+                        badgeEl.innerText = "आजचा स्टॉक संपला (Sold Out)";
+                        badgeEl.className = "badge badge-red";
+                        orderBtn.disabled = true;
+                        orderBtn.innerText = "❌ आजचा स्टॉक संपला आहे";
+                    } else {
+                        stockEl.innerText = stock + " शिल्लक";
+                        badgeEl.innerText = "आज उपलब्ध (" + stock + " शिल्लक)";
+                        badgeEl.className = "badge badge-orange";
+                        orderBtn.disabled = false;
+                        orderBtn.innerText = "📲 WhatsApp वर ऑर्डर करा";
+                    }
+
+                    // 3. आजचा आहार
                     if(cols[2]) document.getElementById("daily-feed").innerText = cols[2].trim();
+
+                    // 4. अंड्यांचा दर (Rate) आणि पॅक किमती अपडेट
+                    if(cols[3] && !isNaN(parseInt(cols[3]))) {
+                        currentRate = parseInt(cols[3].trim());
+                        document.getElementById("rate-display").innerHTML = `₹${currentRate} / अंडे <span style="font-size: 12px; font-weight: normal; color: #64748b;">(किमान ६ अंडी)</span>`;
+                        
+                        const qtySelect = document.getElementById("egg-qty");
+                        qtySelect.options[0].text = `६ अंडी पॅक - ₹${currentRate * 6}`;
+                        qtySelect.options[0].value = `6 अंडी (₹${currentRate * 6})`;
+                        
+                        qtySelect.options[1].text = `१२ अंडी पॅक - ₹${currentRate * 12}`;
+                        qtySelect.options[1].value = `12 अंडी (₹${currentRate * 12})`;
+                        
+                        qtySelect.options[2].text = `३० अंडी ट्रे - ₹${currentRate * 30}`;
+                        qtySelect.options[2].value = `30 अंडी ट्रे (₹${currentRate * 30})`;
+                    }
                 }
             } catch (error) {
-                console.log("डेटा लोड होत आहे...");
-            }
+            console.log("डेटा लोड होत आहे...");
         }
-        fetchFarmData();
+    }
+    fetchFarmData();
 
-        function orderWhatsApp(product) {
-            const phone = "919158903851"; 
-            const qty = document.getElementById('egg-qty').value;
-            const city = document.getElementById('delivery-city').value;
-            const name = document.getElementById('cust-name').value || "ग्राहक";
-            
-            let msg = `नमस्कार Shree Pure Organics! मला *${product}* ऑर्डर करायचे आहे.%0A`;
-            if(product === 'गावरान अंडी') {
-                msg += `📦 पॅक: ${qty}%0A📍 ठिकाण: ${city}%0A👤 नाव/पत्ता: ${name}`;
-            } else {
-                msg += `मला ऑरगॅनिक मोरिंगा पावडर तयार झाल्यावर कळवा. नाव: ${name}`;
-            }
-            window.open(`https://wa.me/${phone}?text=${msg}`, '_blank');
+    function orderWhatsApp(product) {
+        const phone = "919158903851"; 
+        const qty = document.getElementById('egg-qty').value;
+        const city = document.getElementById('delivery-city').value;
+        const name = document.getElementById('cust-name').value || "ग्राहक";
+        
+        let msg = `नमस्कार Shree Pure Organics! मला *${product}* ऑर्डर करायचे आहे.%0A`;
+        if(product === 'गावरान अंडी') {
+            msg += `📦 पॅक: ${qty}%0A📍 ठिकाण: ${city}%0A👤 नाव/पत्ता: ${name}`;
+        } else {
+            msg += `मला ऑरगॅनिक मोरिंगा पावडर तयार झाल्यावर कळवा. नाव: ${name}`;
         }
-    </script>
+        window.open(`https://wa.me{phone}?text=${msg}`, '_blank');
+    }
+</script>
 </body>
 </html>
