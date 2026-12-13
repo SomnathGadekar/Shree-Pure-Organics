@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shree Pure Organics | शुद्ध गावरान अंडी आणि मोरिंगा</title>
+    <script src="https://tailwindcss.com"></script>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <style>
+        body { font-family: 'Noto Sans Devanagari', sans-serif; background-color: #f8fafc; }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-green-700 text-white p-4 shadow-md sticky top-0 z-50">
+        <div class="max-w-4xl mx-auto flex justify-between items-center">
+            <div>
+                <h1 class="text-xl font-bold">🌿 Shree Pure Organics</h1>
+                <p class="text-xs text-green-100">अंजनगाव, ता. बारामती | १००% मुक्त संचार गावरान</p>
+            </div>
+            <span class="bg-red-500 text-white text-xs px-2 py-1 rounded-full animate-pulse font-semibold">● LIVE FARM</span>
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto p-4 space-y-6">
+
+        <!-- 1. Live Camera & AI Vision Section -->
+        <section class="bg-white rounded-xl shadow p-4">
+            <div class="flex justify-between items-center mb-2">
+                <h2 class="text-lg font-bold text-green-800">📹 लाईव्ह फार्म कॅमेरा (AI मॉनिटरिंग)</h2>
+                <span class="text-xs bg-green-100 text-green-800 px-2 py-1 rounded font-semibold">AI Vision Active</span>
+            </div>
+            
+            <!-- YouTube Live Embed (येथे तुमच्या YouTube Live चा Video ID टाका) -->
+            <div class="bg-black rounded-lg overflow-hidden mb-3">
+                <iframe class="w-full h-56 sm:h-80" src="https://youtube.com" title="Live Farm Cam" frameborder="0" allowfullscreen></iframe>
+            </div>
+
+            <!-- AI Stats Bar (Google Sheet मधून आपोआप अपडेट होईल) -->
+            <div class="grid grid-cols-3 gap-2 text-center bg-green-50 p-3 rounded-lg border border-green-200">
+                <div>
+                    <p class="text-xs text-gray-500">मोकळ्या जागेतील पक्षी</p>
+                    <p id="bird-count" class="text-lg font-bold text-green-700">185 / 200</p>
+                </div>
+                <div>
+                    <p class="text-xs text-gray-500">आजचा शुद्ध आहार</p>
+                    <p id="daily-feed" class="text-xs sm:text-sm font-bold text-gray-800">मका + बाजरी + शेवग्याचा पाला + bhusa</p>
+                </div>
+                <div>
+                    <p class="text-xs text-gray-500">आजची ताजी अंडी</p>
+                    <p id="egg-stock" class="text-lg font-bold text-orange-600">8 शिल्लक</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Products Section (Eggs + Future Moringa) -->
+        <section class="grid sm:grid-cols-2 gap-4">
+            
+            <!-- Product 1: Gavran Eggs -->
+            <div class="bg-white rounded-xl shadow p-4 border-t-4 border-orange-500">
+                <span class="bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded font-bold">आज उपलब्ध</span>
+                <h3 class="text-lg font-bold mt-2">🥚 शुद्ध गावरान अंडी (Free-Range)</h3>
+                <p class="text-sm text-gray-600 mt-1">शेवग्याचा पाला आणि नैसर्गिक धान्यावर वाढलेल्या कोंबड्यांची अंडी. कोणतेही केमिकल किंवा अँटिबायोटिक्स नाहीत.</p>
+                <div class="mt-3 text-lg font-bold text-gray-900">₹१८ / अंडे <span class="text-xs font-normal text-gray-500">(किमान ६ अंडी)</span></div>
+                
+                <div class="mt-4 space-y-2">
+                    <select id="egg-qty" class="w-full border rounded p-2 text-sm">
+                        <option value="6 अंडी (₹108)">६ अंडी पॅक - ₹१०८</option>
+                        <option value="12 अंडी (₹210)">१२ अंडी पॅक - ₹२१०</option>
+                        <option value="30 अंडी ट्रे (₹500)">३० अंडी ट्रे - ₹५००</option>
+                    </select>
+                    <select id="delivery-city" class="w-full border rounded p-2 text-sm">
+                        <option value="बारामती शहर">डिलिव्हरी: बारामती शहर</option>
+                        <option value="पुणे (रविवार डिलिव्हरी)">डिलिव्हरी: पुणे (रविवार विशेष)</option>
+                        <option value="फार्म पिकअप (अंजनगाव)">फार्म पिकअप (अंजनगाव)</option>
+                    </select>
+                    <input type="text" id="cust-name" placeholder="तुमचे नाव आणि पत्ता" class="w-full border rounded p-2 text-sm">
+                    <button onclick="orderWhatsApp('गावरान अंडी')" class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-2 rounded-lg transition">
+                        📲 WhatsApp वर ऑर्डर करा
+                    </button>
+                </div>
+            </div>
+
+            <!-- Product 2: Future Moringa Powder -->
+            <div class="bg-white rounded-xl shadow p-4 border-t-4 border-green-600 flex flex-col justify-between">
+                <div>
+                    <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded font-bold">लवकरच येत आहे (Pre-Booking)</span>
+                    <h3 class="text-lg font-bold mt-2">🌿 ऑरगॅनिक मोरिंगा पावडर (शेवगा)</h3>
+                    <p class="text-sm text-gray-600 mt-1">आमच्या अंजनगावच्या शेतातील शुद्ध शेवग्याच्या पानांपासून सावलीत सुकवून बनवलेली नैसर्गिक पावडर.</p>
+                    <ul class="text-xs text-gray-600 mt-2 space-y-1">
+                        <li>✅ १००% केमिकल-मुक्त आणि ताजी</li>
+                        <li>✅ रोगप्रतिकारक शक्ती आणि उर्जेसाठी उत्तम</li>
+                    </ul>
+                </div>
+                <div class="mt-4">
+                    <button onclick="orderWhatsApp('मोरिंगा पावडर (Pre-Booking)')" class="w-full bg-gray-800 hover:bg-gray-900 text-white font-bold py-2 rounded-lg transition">
+                        🔔 स्टॉक आल्यावर मला कळवा (Pre-Book)
+                    </button>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script>
+        // तुमची Google Sheet TSV लिंक
+        const sheetTSVUrl = "https://google.com";
+
+        async function fetchFarmData() {
+            try {
+                const response = await fetch(sheetTSVUrl);
+                const data = await response.text();
+                const rows = data.split("\n");
+                if (rows.length > 1) {
+                    const cols = rows[1].split("\t");
+                    if(cols[0]) document.getElementById("bird-count").innerText = cols[0].trim() + " / 200";
+                    if(cols[1]) document.getElementById("egg-stock").innerText = cols[1].trim() + " शिल्लक";
+                    if(cols[2]) document.getElementById("daily-feed").innerText = cols[2].trim();
+                }
+            } catch (error) {
+                console.log("डेटा लोड होत आहे...");
+            }
+        }
+        fetchFarmData();
+
+        function orderWhatsApp(product) {
+            const phone = "919158903851"; 
+            const qty = document.getElementById('egg-qty').value;
+            const city = document.getElementById('delivery-city').value;
+            const name = document.getElementById('cust-name').value || "ग्राहक";
+            
+            let msg = `नमस्कार Shree Pure Organics! मला *${product}* ऑर्डर करायचे आहे.%0A`;
+            if(product === 'गावरान अंडी') {
+                msg += `📦 पॅक: ${qty}%0A📍 ठिकाण: ${city}%0A👤 नाव/पत्ता: ${name}`;
+            } else {
+                msg += `मला ऑरगॅनिक मोरिंगा पावडर तयार झाल्यावर कळवा. नाव: ${name}`;
+            }
+            window.open(`https://wa.me{phone}?text=${msg}`, '_blank');
+        }
+    </script>
+</body>
+</html>
