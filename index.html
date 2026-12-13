@@ -54,7 +54,7 @@
         <!-- 1. Live Camera & AI Vision Section -->
         <section>
             <h2>📹 अंजनगाव फार्मची झलक (AI मॉनिटरिंग)</h2>
-            <iframe src="https://www.youtube.com" title="Shree Pure Organics Farm" allowfullscreen></iframe>
+            <iframe src="https://www.youtube.com/embed/Jo9-haM49lY" title="Shree Pure Organics Farm" allowfullscreen></iframe>
 
             <div class="grid-cols-3">
                 <div>
@@ -126,7 +126,7 @@
                 const data = await response.text();
                 const rows = data.split("\n");
                 if (rows.length > 1) {
-                    const cols = rows[1].split("\t");
+                    const cols = rows[1].split(",");
                     
                     // 1. पक्षी संख्या
                     if(cols[0]) document.getElementById("bird-count").innerText = cols[0].trim() + " / 200";
