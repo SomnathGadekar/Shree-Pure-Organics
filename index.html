@@ -189,7 +189,8 @@
         } else {
             msg += `मला ऑरगॅनिक मोरिंगा पावडर तयार झाल्यावर कळवा. नाव: ${name}`;
         }
-        window.open(`https://wa.me{phone}?text=${msg}`, '_blank');
+        window.open("https://wa.me/919158903851?text=" + encodeURIComponent(msg), "_blank");
+
     }
 </script>
 </body>
