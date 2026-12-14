@@ -299,21 +299,37 @@
       messagesArea.scrollTop = messagesArea.scrollHeight;
     }
 
-    function getReply(q) {
-      if (q.includes('दर') || q.includes('किंमत') || q.includes('rate') || q.includes('price') || q.includes('अंडी') || q.includes('अंड्यांचे')) {
+        function getReply(q) {
+      // १. अंड्यांचे दर (Marathi, English & Hinglish)
+      if (q.includes('दर') || q.includes('किंमत') || q.includes('rate') || q.includes('price') || q.includes('cost') || q.includes('अंडी') || q.includes('अंड्यांचे') || q.includes('egg') || q.includes('andyache') || q.includes('andi') || q.includes('dar') || q.includes('kimat') || q.includes('tray') || q.includes('ट्रे')) {
         return '🥚 <b>शुद्ध गावरान अंडी दर:</b><br>• ₹18 प्रति अंडे<br>• ६ अंडी पॅक: ₹108<br>• १२ अंडी पॅक: ₹216<br>• ३० अंडी ट्रे: ₹540';
-      } else if (q.includes('डिलिव्हरी') || q.includes('delivery') || q.includes('पत्ता') || q.includes('बारामती') || q.includes('अंजनगाव')) {
+      } 
+      // २. डिलिव्हरी आणि पत्ता
+      else if (q.includes('डिलिव्हरी') || q.includes('delivery') || q.includes('पत्ता') || q.includes('बारामती') || q.includes('अंजनगाव') || q.includes('kuthe') || q.includes('kothe') || q.includes('address') || q.includes('location') || q.includes('baramati') || q.includes('anjangaon') || q.includes('pickup')) {
         return '🚚 <b>डिलिव्हरी माहिती:</b><br>आम्ही <b>बारामती शहर</b> आणि <b>अंजनगाव</b> परिसरात ताजी डिलिव्हरी देतो. तुम्ही फार्मवरून थेट पिकअप देखील करू शकता.';
-      } else if (q.includes('मोरिंगा') || q.includes('शेवगा') || q.includes('moringa') || q.includes('पावडर')) {
+      } 
+      // ३. मोरिंगा पावडर
+      else if (q.includes('मोरिंगा') || q.includes('शेवगा') || q.includes('moringa') || q.includes('पावडर') || q.includes('powder') || q.includes('shevga') || q.includes('book')) {
         return '🌿 <b>ऑरगॅनिक मोरिंगा पावडर:</b><br>सावलीत सुकवलेल्या शुद्ध शेवग्याच्या पानांची पावडर लवकरच उपलब्ध होत आहे. तुम्ही वरच्या बटणावरून Pre-Book करू शकता!';
-      } else if (q.includes('आहार') || q.includes('खाद्य') || q.includes('शुद्ध') || q.includes('organic')) {
+      } 
+      // ४. कोंबड्यांचा आहार आणि शुद्धता
+      else if (q.includes('आहार') || q.includes('खाद्य') || q.includes('शुद्ध') || q.includes('organic') || q.includes('feed') || q.includes('aahar') || q.includes('khady') || q.includes('shuddh') || q.includes('gavran') || q.includes('गावरान')) {
         return '🌾 आमच्या कोंबड्या १००% मुक्त संचार (Free-Range) असून त्यांना फक्त <b>मका, बाजरी आणि शेवग्याचा पाला</b> दिला जातो. कोणतेही केमिकल वापरले जात नाही.';
-      } else if (q.includes('ऑर्डर') || q.includes('order') || q.includes('संपर्क') || q.includes('whatsapp')) {
+      } 
+      // ५. ऑर्डर आणि संपर्क
+      else if (q.includes('ऑर्डर') || q.includes('order') || q.includes('संपर्क') || q.includes('whatsapp') || q.includes('contact') || q.includes('number') || q.includes('नंबर') || q.includes('kashi') || q.includes('कशी')) {
         return '📲 ऑर्डर करण्यासाठी पेजवरील हिरव्या रंगाच्या <b>"WhatsApp वर ऑर्डर करा"</b> बटणावर क्लिक करा, तुमचा मेसेज थेट आमच्यापर्यंत पोहोचेल!';
-      } else {
-        return 'धन्यवाद! या प्रश्नाच्या अधिक माहितीसाठी तुम्ही थेट आमच्या <b>WhatsApp ऑर्डर बटणावर</b> क्लिक करून संवाद साधू शकता किंवा वरील बटणांमधून विषय निवडा.';
+      } 
+      // ६. नमस्कार / अभिवादन
+      else if (q.includes('hi') || q.includes('hello') || q.includes('namaskar') || q.includes('नमस्कार') || q.includes('hii')) {
+        return '🙏 नमस्कार! <b>Shree Pure Organics</b> मध्ये आपले स्वागत आहे. मी तुम्हाला अंड्यांचे दर, डिलिव्हरी किंवा मोरिंगा पावडरबद्दल मदत करू शकतो.';
+      }
+      // ७. इतर प्रश्न
+      else {
+        return 'धन्यवाद! या प्रश्नाच्या अधिक माहितीसाठी तुम्ही थेट आमच्या <b>WhatsApp ऑर्डर बटणावर</b> क्लिक करून संवाद साधू शकता किंवा खालील बटणांमधून विषय निवडा.';
       }
     }
+
 
     function handleSend() {
       const text = userInput.value.trim();
